@@ -1,0 +1,4 @@
+opencv-python==5.1.0.95
+numpy==2.5.5
+PyAutoGUI==0.9.54
+pillow==13.0.0
